@@ -1,0 +1,14 @@
+/home/toonprgmr/Projects/hello-csharp/bin/Debug/net10.0/hello-csharp
+/home/toonprgmr/Projects/hello-csharp/bin/Debug/net10.0/hello-csharp.deps.json
+/home/toonprgmr/Projects/hello-csharp/bin/Debug/net10.0/hello-csharp.runtimeconfig.json
+/home/toonprgmr/Projects/hello-csharp/bin/Debug/net10.0/hello-csharp.dll
+/home/toonprgmr/Projects/hello-csharp/bin/Debug/net10.0/hello-csharp.pdb
+/home/toonprgmr/Projects/hello-csharp/obj/Debug/net10.0/hello-csharp.GeneratedMSBuildEditorConfig.editorconfig
+/home/toonprgmr/Projects/hello-csharp/obj/Debug/net10.0/hello-csharp.AssemblyInfoInputs.cache
+/home/toonprgmr/Projects/hello-csharp/obj/Debug/net10.0/hello-csharp.AssemblyInfo.cs
+/home/toonprgmr/Projects/hello-csharp/obj/Debug/net10.0/hello-csharp.csproj.CoreCompileInputs.cache
+/home/toonprgmr/Projects/hello-csharp/obj/Debug/net10.0/hello-csharp.dll
+/home/toonprgmr/Projects/hello-csharp/obj/Debug/net10.0/refint/hello-csharp.dll
+/home/toonprgmr/Projects/hello-csharp/obj/Debug/net10.0/hello-csharp.pdb
+/home/toonprgmr/Projects/hello-csharp/obj/Debug/net10.0/hello-csharp.genruntimeconfig.cache
+/home/toonprgmr/Projects/hello-csharp/obj/Debug/net10.0/ref/hello-csharp.dll
